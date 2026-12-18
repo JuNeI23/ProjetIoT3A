@@ -8,7 +8,7 @@ Voici son contenu :
 - architecture_generale.md
 - specifications_IHM.md
 - parcours_utilisateur.md
-- specifications_armoires.md
+- specifications_frigos.md
 - specifications_communication.md
 - modele_de_donnees.md
 - gestion_etats_LED.md
