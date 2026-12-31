@@ -12,7 +12,7 @@ Laptop (FastAPI, React, SQLite) ⇄ USB / série ⇄ ESP8266 centrale ⇄ Wi-Fi 
 - Recevoir les données transmises par la passerelle USB série et envoyer les commandes aux frigos via celle-ci.
 - Centraliser et persister inventaire, mesures, événements et alertes.
 - Détecter les frigos hors ligne à partir de leur heartbeat.
-- Gérer l’authentification et l’historisation.
+- Gérer l’historisation.
 - Démarrer automatiquement après redémarrage.
 
 ## 3.3 Stack technologique
@@ -25,7 +25,7 @@ Laptop (FastAPI, React, SQLite) ⇄ USB / série ⇄ ESP8266 centrale ⇄ Wi-Fi 
 | Serveur           | Système d’exploitation du laptop | Hébergement local                                      |
 | Backend           | Python / FastAPI                 | API, logique métier, réception CoAP et alertes         |
 | Frontend          | React / TypeScript               | IHM Web simple                                         |
-| Persistance       | SQLite                           | Inventaire, événements, mesures, alertes, utilisateurs |
+| Persistance       | SQLite                           | Inventaire, événements, mesures, alertes               |
 | Déploiement       | Docker Compose (à confirmer)     | Démarrage et supervision des services                  |
 | Accès utilisateur | HTTP sur TCP/IP / navigateur     | Accès laptop au serveur                                |
 

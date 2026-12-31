@@ -36,7 +36,6 @@ Développer des frigos intelligents capables de transmettre des informations à 
 ### Architecture & réseau
 - Le serveur tourne de façon continue (**Host**), hébergé sur une carte embarquée qui sert également l'IHM.
 - Un redémarrage du serveur ou la panne d'un équipement ne perturbe pas le réseau, qui se reforme dynamiquement.
-- Authentification des employés sur le serveur (login hashé).
 - Fonctionnement client/serveur : les capteurs envoient la donnée dès qu'ils ont quelque chose à émettre.
 - L'électronique des racks fonctionne sur batterie.
 - L'électronique qui n'est pas directement liée au serveur communique via **CoAP**.

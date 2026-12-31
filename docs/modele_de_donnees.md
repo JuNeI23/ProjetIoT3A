@@ -8,7 +8,6 @@
 | Mesure thermique | id, fridge_id, raw_value, displayed_value, timestamp, sensor_status                              |
 | Événement        | id, event_type, object_id, slot_id, fridge_id, timestamp                                         |
 | Alerte           | id, fridge_id, alert_type, severity, status, timestamp, resolved_at                              |
-| Utilisateur      | id, username, password_hash, role                                                                |
 
 ## 8.1 Taux de remplissage
 
